@@ -1,0 +1,8 @@
+aktifin localhost:3000 (dev mode)
+    npm run dev
+
+buka prisma studio (tabel)
+    npx prisma studio
+
+matiin/kill terminal
+    ctrl+c
